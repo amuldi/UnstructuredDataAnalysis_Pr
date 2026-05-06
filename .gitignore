@@ -1,7 +1,21 @@
+.DS_Store
+.claude/
 venv/
-*.csv
-*.pkl
-A_DeviceMotion_data/
-B_Accelerometer_data/
-C_Gyroscope_data/
 __pycache__/
+*.py[cod]
+
+# Large/local data files
+*.csv
+*.csv.gz
+*.pkl
+*.zip
+data/raw/
+data/stock/
+data/features/
+data/models/
+
+# External source dataset copy
+external/motion-sense-master/
+
+# Local plotting/cache files
+outputs/.mplconfig/

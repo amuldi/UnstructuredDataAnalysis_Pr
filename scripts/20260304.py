@@ -2,9 +2,11 @@ import pandas as pd # 데이터 프레임, CSV 파일 읽기
 import numpy as np # 벡터 연산, 수치 계산  
 import os # 폴더 경로, 파일 탐색
 import glob # 파일 목록 패턴 매칭
+from pathlib import Path
 
 # 데이터셋 경로 설정
-dataset_path = '/Users/jsh/Desktop/study/3-1/비정형데이터분석/motion-sense-master'
+project_dir = Path(__file__).resolve().parents[1]
+dataset_path = project_dir / 'external' / 'motion-sense-master'
 
 # 경로 확인
 if os.path.exists(dataset_path):
@@ -46,8 +48,7 @@ final_df['mag_acc'] = calculate_magnitude(
 print(final_df[['userAcceleration.x', 'mag_acc']].head())
 
 # 분석 상태 저장  
-final_df.to_csv('processed_data.csv', index=False) # CSV 파일로 저장
-
+final_df.to_csv(project_dir / 'data' / 'features' / 'processed_data.csv', index=False) # CSV 파일로 저장
 
 
 
