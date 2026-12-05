@@ -19,3 +19,6 @@ external/motion-sense-master/
 
 # Local plotting/cache files
 outputs/.mplconfig/
+node_modules/
+dist/
+.ipynb_checkpoints/
